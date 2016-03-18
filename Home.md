@@ -10,13 +10,7 @@ This wiki is intended to be a central place for anything relating to SAPUI5 or [
 
 ### Contributing
 
-This is designed to be a living community document, so contributions are encouraged. Nothing too big or too small!
-
-If you'd like to contribute, feel free to clone this repository, make your changes and send a pull request. New to [contributing using GitHub](https://guides.github.com/activities/contributing-to-open-source/)? New to [pull requests](https://help.github.com/articles/using-pull-requests/)?
-
-If you're stuck, feel free to join the [Slack Community](http://slackui5invite.herokuapp.com/) and ask for help!
-
-Information about both SAPUI5 and OpenUI5 is welcomed.
+This is designed to be a living community document, so contributions are encouraged. Please see the [contributing page](https://github.com/UI5Community/wiki/wiki/Contributing) for more information.
 
 ### Disclaimer
 
