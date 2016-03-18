@@ -1,4 +1,5 @@
 # UI5 Community Wiki
+<img alt="UI5 Community Logo" src="https://github.com/UI5Community/wiki/blob/master/UI5_Community.png" width="300" align="right">
 
 Welcome to the UI5 Community Wiki. 
 
